@@ -26,7 +26,8 @@ do aktywności.
 Czyli menedżer układu, który pozwala użytkownikowi przeciągnięciem
 palca przewracać strony w lewo i w prawo. Poprawił on ogólny wygląd
 aplikacji.
-• Recyclerview
+
+## • Recyclerview
 Umożliwił on wyświetlanie dużego zbioru danych w przystępny sposób
 
 ## • Android Studio
